@@ -1,0 +1,132 @@
+:root {
+  --primary: #c79a3b;
+  --dark: #111;
+  --light: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--light);
+  color: #222;
+}
+
+/* HERO */
+header {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c')
+              center/cover no-repeat;
+  position: relative;
+  color: white;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  animation: fadeIn 1.5s ease;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.btn {
+  background: var(--primary);
+  color: #000;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* SECTION */
+section {
+  padding: 60px 8%;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* MATERI */
+.materi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* QUIZ */
+.quiz {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* VIDEO */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.video-grid iframe {
+  width: 100%;
+  height: 250px;
+  border-radius: 15px;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  color: #ccc;
+  text-align: center;
+  padding: 30px;
+}
